@@ -1,0 +1,402 @@
+[
+  {
+    "id": "fixture-01",
+    "language": "en",
+    "input": "Synthetic example 1: preserve the recorded phrase.",
+    "output": "Order received",
+    "checks": [
+      {
+        "type": "contains",
+        "value": "Order received"
+      },
+      {
+        "type": "nfc"
+      }
+    ],
+    "review_status": "unreviewed_synthetic"
+  },
+  {
+    "id": "fixture-02",
+    "language": "pcm",
+    "input": "Synthetic example 2: preserve the recorded phrase.",
+    "output": "I don pay",
+    "checks": [
+      {
+        "type": "contains",
+        "value": "I don pay"
+      },
+      {
+        "type": "nfc"
+      }
+    ],
+    "review_status": "unreviewed_synthetic"
+  },
+  {
+    "id": "fixture-03",
+    "language": "yo",
+    "input": "Synthetic example 3: preserve the recorded phrase.",
+    "output": "Ẹ ṣé",
+    "checks": [
+      {
+        "type": "contains",
+        "value": "Ẹ ṣé"
+      },
+      {
+        "type": "nfc"
+      }
+    ],
+    "review_status": "unreviewed_synthetic"
+  },
+  {
+    "id": "fixture-04",
+    "language": "ig",
+    "input": "Synthetic example 4: preserve the recorded phrase.",
+    "output": "Daalụ",
+    "checks": [
+      {
+        "type": "contains",
+        "value": "Daalụ"
+      },
+      {
+        "type": "nfc"
+      }
+    ],
+    "review_status": "unreviewed_synthetic"
+  },
+  {
+    "id": "fixture-05",
+    "language": "ha",
+    "input": "Synthetic example 5: preserve the recorded phrase.",
+    "output": "Na gode",
+    "checks": [
+      {
+        "type": "contains",
+        "value": "Na gode"
+      },
+      {
+        "type": "nfc"
+      }
+    ],
+    "review_status": "unreviewed_synthetic"
+  },
+  {
+    "id": "fixture-06",
+    "language": "en",
+    "input": "Synthetic example 6: preserve the recorded phrase.",
+    "output": "Order received",
+    "checks": [
+      {
+        "type": "contains",
+        "value": "Order received"
+      },
+      {
+        "type": "nfc"
+      }
+    ],
+    "review_status": "unreviewed_synthetic"
+  },
+  {
+    "id": "fixture-07",
+    "language": "pcm",
+    "input": "Synthetic example 7: preserve the recorded phrase.",
+    "output": "I don pay",
+    "checks": [
+      {
+        "type": "contains",
+        "value": "I don pay"
+      },
+      {
+        "type": "nfc"
+      }
+    ],
+    "review_status": "unreviewed_synthetic"
+  },
+  {
+    "id": "fixture-08",
+    "language": "yo",
+    "input": "Synthetic example 8: preserve the recorded phrase.",
+    "output": "Ẹ ṣé",
+    "checks": [
+      {
+        "type": "contains",
+        "value": "Ẹ ṣé"
+      },
+      {
+        "type": "nfc"
+      }
+    ],
+    "review_status": "unreviewed_synthetic"
+  },
+  {
+    "id": "fixture-09",
+    "language": "ig",
+    "input": "Synthetic example 9: preserve the recorded phrase.",
+    "output": "Daalụ",
+    "checks": [
+      {
+        "type": "contains",
+        "value": "Daalụ"
+      },
+      {
+        "type": "nfc"
+      }
+    ],
+    "review_status": "unreviewed_synthetic"
+  },
+  {
+    "id": "fixture-10",
+    "language": "ha",
+    "input": "Synthetic example 10: preserve the recorded phrase.",
+    "output": "Na gode",
+    "checks": [
+      {
+        "type": "contains",
+        "value": "Na gode"
+      },
+      {
+        "type": "nfc"
+      }
+    ],
+    "review_status": "unreviewed_synthetic"
+  },
+  {
+    "id": "fixture-11",
+    "language": "en",
+    "input": "Synthetic example 11: preserve the recorded phrase.",
+    "output": "Order received",
+    "checks": [
+      {
+        "type": "contains",
+        "value": "Order received"
+      },
+      {
+        "type": "nfc"
+      }
+    ],
+    "review_status": "unreviewed_synthetic"
+  },
+  {
+    "id": "fixture-12",
+    "language": "pcm",
+    "input": "Synthetic example 12: preserve the recorded phrase.",
+    "output": "I don pay",
+    "checks": [
+      {
+        "type": "contains",
+        "value": "I don pay"
+      },
+      {
+        "type": "nfc"
+      }
+    ],
+    "review_status": "unreviewed_synthetic"
+  },
+  {
+    "id": "fixture-13",
+    "language": "yo",
+    "input": "Synthetic example 13: preserve the recorded phrase.",
+    "output": "Ẹ ṣé",
+    "checks": [
+      {
+        "type": "contains",
+        "value": "Ẹ ṣé"
+      },
+      {
+        "type": "nfc"
+      }
+    ],
+    "review_status": "unreviewed_synthetic"
+  },
+  {
+    "id": "fixture-14",
+    "language": "ig",
+    "input": "Synthetic example 14: preserve the recorded phrase.",
+    "output": "Daalụ",
+    "checks": [
+      {
+        "type": "contains",
+        "value": "Daalụ"
+      },
+      {
+        "type": "nfc"
+      }
+    ],
+    "review_status": "unreviewed_synthetic"
+  },
+  {
+    "id": "fixture-15",
+    "language": "ha",
+    "input": "Synthetic example 15: preserve the recorded phrase.",
+    "output": "Na gode",
+    "checks": [
+      {
+        "type": "contains",
+        "value": "Na gode"
+      },
+      {
+        "type": "nfc"
+      }
+    ],
+    "review_status": "unreviewed_synthetic"
+  },
+  {
+    "id": "fixture-16",
+    "language": "en",
+    "input": "Synthetic example 16: preserve the recorded phrase.",
+    "output": "Order received",
+    "checks": [
+      {
+        "type": "contains",
+        "value": "Order received"
+      },
+      {
+        "type": "nfc"
+      }
+    ],
+    "review_status": "unreviewed_synthetic"
+  },
+  {
+    "id": "fixture-17",
+    "language": "pcm",
+    "input": "Synthetic example 17: preserve the recorded phrase.",
+    "output": "I don pay",
+    "checks": [
+      {
+        "type": "contains",
+        "value": "I don pay"
+      },
+      {
+        "type": "nfc"
+      }
+    ],
+    "review_status": "unreviewed_synthetic"
+  },
+  {
+    "id": "fixture-18",
+    "language": "yo",
+    "input": "Synthetic example 18: preserve the recorded phrase.",
+    "output": "Ẹ ṣé",
+    "checks": [
+      {
+        "type": "contains",
+        "value": "Ẹ ṣé"
+      },
+      {
+        "type": "nfc"
+      }
+    ],
+    "review_status": "unreviewed_synthetic"
+  },
+  {
+    "id": "fixture-19",
+    "language": "ig",
+    "input": "Synthetic example 19: preserve the recorded phrase.",
+    "output": "Daalụ",
+    "checks": [
+      {
+        "type": "contains",
+        "value": "Daalụ"
+      },
+      {
+        "type": "nfc"
+      }
+    ],
+    "review_status": "unreviewed_synthetic"
+  },
+  {
+    "id": "fixture-20",
+    "language": "ha",
+    "input": "Synthetic example 20: preserve the recorded phrase.",
+    "output": "Na gode",
+    "checks": [
+      {
+        "type": "contains",
+        "value": "Na gode"
+      },
+      {
+        "type": "nfc"
+      }
+    ],
+    "review_status": "unreviewed_synthetic"
+  },
+  {
+    "id": "fixture-21",
+    "language": "en",
+    "input": "Synthetic example 21: preserve the recorded phrase.",
+    "output": "Order received",
+    "checks": [
+      {
+        "type": "contains",
+        "value": "Order received"
+      },
+      {
+        "type": "nfc"
+      }
+    ],
+    "review_status": "unreviewed_synthetic"
+  },
+  {
+    "id": "fixture-22",
+    "language": "pcm",
+    "input": "Synthetic example 22: preserve the recorded phrase.",
+    "output": "I don pay",
+    "checks": [
+      {
+        "type": "contains",
+        "value": "I don pay"
+      },
+      {
+        "type": "nfc"
+      }
+    ],
+    "review_status": "unreviewed_synthetic"
+  },
+  {
+    "id": "fixture-23",
+    "language": "yo",
+    "input": "Synthetic example 23: preserve the recorded phrase.",
+    "output": "Ẹ ṣé",
+    "checks": [
+      {
+        "type": "contains",
+        "value": "Ẹ ṣé"
+      },
+      {
+        "type": "nfc"
+      }
+    ],
+    "review_status": "unreviewed_synthetic"
+  },
+  {
+    "id": "fixture-24",
+    "language": "ig",
+    "input": "Synthetic example 24: preserve the recorded phrase.",
+    "output": "Daalụ",
+    "checks": [
+      {
+        "type": "contains",
+        "value": "Daalụ"
+      },
+      {
+        "type": "nfc"
+      }
+    ],
+    "review_status": "unreviewed_synthetic"
+  },
+  {
+    "id": "fixture-25",
+    "language": "ha",
+    "input": "Synthetic example 25: preserve the recorded phrase.",
+    "output": "Na gode",
+    "checks": [
+      {
+        "type": "contains",
+        "value": "Na gode"
+      },
+      {
+        "type": "nfc"
+      }
+    ],
+    "review_status": "unreviewed_synthetic"
+  }
+]
