@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "langbridge-test"
+version = "0.1.0"
+description = "Offline-first multilingual AI recorded-output regression checks"
+requires-python = ">=3.11"
+license = "Apache-2.0"
+readme = "README.md"
+
+[project.scripts]
+langbridge = "langbridge.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["langbridge*"]
